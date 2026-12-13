@@ -7,7 +7,7 @@
     ../../../common/wayland/rofi
     ../../../common/wayland/hyprpaper
     ../../../core/home
-    ./noctalia
+    ../../../common/wayland/noctalia
     ./settings
     # ../../../common/scripts/browser.nix
     ./smartbrowser.nix

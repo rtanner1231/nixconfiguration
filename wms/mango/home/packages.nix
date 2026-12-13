@@ -5,9 +5,17 @@
 {
   home.packages = with pkgs; [
     nautilus # File manager
+    kdePackages.dolphin
+    kdePackages.ark
+    kdePackages.kio-extras
+    zip
+    unzip
+    p7zip
+    unrar
     cliphist
     networkmanagerapplet
     playerctl
+    brightnessctl
     qalculate-gtk
     swaynotificationcenter
     swayosd
@@ -15,6 +23,7 @@
     wl-clipboard
     wl-clip-persist
     wl-color-picker
+    wlopm
     alacritty
     wev
     kdePackages.kate
@@ -26,5 +35,4 @@
     wtype
     satty
   ];
-
 }

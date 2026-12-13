@@ -13,5 +13,4 @@
     gifski
     # gpu-screen-recorder
   ];
-
 }

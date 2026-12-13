@@ -141,7 +141,7 @@ let
     fi
 
     # Define all Window Manager options
-    all_wms="GNOME\nKDE\nCinnamon\nHyprland\nNiri"
+    all_wms="GNOME\nKDE\nCinnamon\nHyprland\nNiri\nMango"
 
     # Filter out the current WM if NIXWM is set
     if [ -n "$NIXWM" ]; then
@@ -172,6 +172,9 @@ let
             ;;
         "Niri")
             flake_target="niri"
+            ;;
+        "Mango")
+            flake_target="mango"
             ;;
         *)
             # Exit if no option is chosen (e.g., user presses Esc)
