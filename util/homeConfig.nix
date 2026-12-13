@@ -24,6 +24,7 @@
       imports = [
         wmHome
         inputs.suitecloud.homeManagerModules.${pkgs.stdenv.hostPlatform.system}.default
+        inputs.hex.homeManagerModules.default
       ]
       ++ lib.optional (builtins.pathExists profileHomeFile) profileHomeFile;
       home = {

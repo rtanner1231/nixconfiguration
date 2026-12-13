@@ -85,4 +85,10 @@ in
 
   # Let Home Manager manage itself
   programs.home-manager.enable = true;
+
+  programs.hex = {
+    enable = true;
+    autostart = true;
+    shortcut = "super+space";
+  };
 }

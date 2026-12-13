@@ -116,6 +116,17 @@
     "Mod+B".action.spawn-sh = "noctalia-shell ipc call launcher clipboard";
     "Mod+W".action.spawn-sh = "noctalia-shell ipc call launcher windows";
 
+    # -- Hex Voice Dictation --
+    "Mod+Space".action.spawn = [
+      "hex"
+      "dictation"
+      "toggle"
+    ];
+    "Ctrl+Alt+V".action.spawn = [
+      "hex"
+      "paste-last"
+    ];
+
     "Mod+Shift+P".action.power-off-monitors = [ ];
 
     # -- Column Width Presets --

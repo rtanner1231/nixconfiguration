@@ -200,6 +200,29 @@
         "type": "github"
       }
     },
+    "hex": {
+      "inputs": {
+        "home-manager": [
+          "home-manager"
+        ],
+        "nixpkgs": [
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1795185568,
+        "narHash": "sha256-H+mmYdsSYsyC+1XzB5CMKI+wN6FyDMaz/BCH9BwUVIg=",
+        "owner": "anomalyco",
+        "repo": "hex",
+        "rev": "1ede7bb79283c6d5c003f8f594484f25f79178f0",
+        "type": "github"
+      },
+      "original": {
+        "owner": "anomalyco",
+        "repo": "hex",
+        "type": "github"
+      }
+    },
     "home-manager": {
       "inputs": {
         "nixpkgs": [
@@ -530,6 +553,7 @@
         "dms": "dms",
         "dms-plugin-registry": "dms-plugin-registry",
         "helium": "helium",
+        "hex": "hex",
         "home-manager": "home-manager",
         "mangowm": "mangowm",
         "niri-flake": "niri-flake",

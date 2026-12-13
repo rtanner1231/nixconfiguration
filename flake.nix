@@ -54,6 +54,11 @@
     opencode = {
       url = "github:anomalyco/opencode";
     };
+    hex = {
+      url = "github:anomalyco/hex";
+      inputs.nixpkgs.follows = "nixpkgs";
+      inputs.home-manager.follows = "home-manager";
+    };
   };
   outputs =
     {
@@ -117,6 +122,7 @@
           modules = [
             profile.path
             inputs.nix-sweep.nixosModules.default
+            inputs.hex.nixosModules.default
           ]
           ++ additionalModules;
         };

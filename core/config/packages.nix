@@ -57,5 +57,8 @@
       uv
       openssl
       sqlite
+      keepassxc
     ];
+
+  programs.hex.enable = true;
 }

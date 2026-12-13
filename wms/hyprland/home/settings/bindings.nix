@@ -187,6 +187,10 @@
       (bind "SUPER + D" (exec "noctalia msg panel-toggle launcher"))
       (bind "SUPER + B" (exec "noctalia msg panel-toggle clipboard"))
 
+      # Hex voice dictation
+      (bind "SUPER + SPACE" ''hl.dsp.global("anomaly.hex:dictation")'')
+      (bind "CTRL + ALT + V" ''hl.dsp.global("anomaly.hex:paste-last")'')
+
       (bind "SUPER + W" ''hl.dsp.layout("colresize 1.0")'')
       (bind "SUPER + SHIFT + W" ''hl.dsp.layout("colresize 0.5")'')
 

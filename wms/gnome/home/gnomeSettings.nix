@@ -16,5 +16,9 @@
       natural-scroll = false;
       click-method = "areas";
     };
+    "org/gnome/desktop/wm/keybindings" = {
+      switch-input-source = [ ];
+      switch-input-source-backward = [ ];
+    };
   };
 }
