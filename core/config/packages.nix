@@ -58,6 +58,7 @@
       openssl
       sqlite
       keepassxc
+      inputs.mddog.packages.${pkgs.stdenv.hostPlatform.system}.default
     ];
 
   programs.hex.enable = true;

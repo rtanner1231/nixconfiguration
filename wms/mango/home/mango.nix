@@ -1,10 +1,39 @@
 {
   pkgs,
+  inputs,
   profile,
   ...
 }:
 let
   isL2 = profile.name == "l2";
+  mmsg = "${inputs.mangowm.packages.${pkgs.stdenv.hostPlatform.system}.default}/bin/mmsg";
+  jq = "${pkgs.jq}/bin/jq";
+
+  # Per-monitor single scratchpad toggle:
+  # Minimizes any other visible scratchpad on the currently active monitor
+  # (leaving scratchpads on other monitors untouched), then toggles the target.
+  mangoScratchpad = pkgs.writeShellScriptBin "mango-scratchpad" ''
+    set -euo pipefail
+    regex="$1"
+    cmd="$2"
+
+    active_mon=$(${mmsg} get all-monitors | ${jq} -r '.monitors[] | select(.active) | .name' | head -n1)
+
+    if [ -n "$active_mon" ]; then
+      other_ids=$(${mmsg} get all-clients | ${jq} -r --arg mon "$active_mon" --arg re "$regex" '
+        .clients[]
+        | select(.is_namedscratchpad == true and .is_visible == true and .is_minimized == false and .monitor == $mon)
+        | select(((.appid // "") | test($re)) | not)
+        | .id
+      ')
+      for id in $other_ids; do
+        ${mmsg} dispatch minimized "client,''${id}" >/dev/null || true
+      done
+    fi
+
+    exec ${mmsg} dispatch "toggle_named_scratchpad,''${regex},none,''${cmd}"
+  '';
+
   yaziCmd =
     if isL2 then
       "${pkgs.ghostty}/bin/ghostty --class=com.rick.yazi --window-padding-x=12 --window-padding-y=12 -e ${pkgs.yazi}/bin/yazi"
@@ -12,6 +41,8 @@ let
       "${pkgs.kitty}/bin/kitty --class com.rick.yazi -o remember_window_size=no -o window_padding_width=12 ${pkgs.yazi}/bin/yazi";
 in
 {
+  home.packages = [ mangoScratchpad ];
+
   wayland.windowManager.mango = {
     enable = true;
 

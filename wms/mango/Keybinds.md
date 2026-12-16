@@ -29,7 +29,7 @@ Source of truth: [`home/settings/bindings.conf`](./home/settings/bindings.conf)
 
 ## Named Scratchpads (Special Workspaces)
 
-Launches the app on first press; shows/hides it on subsequent presses (cross-monitor, one visible at a time).
+Launches the app on first press; shows/hides it on subsequent presses (cross-monitor, one active per monitor).
 
 | Shortcut | App |
 | :--- | :--- |

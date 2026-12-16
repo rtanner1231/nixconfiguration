@@ -27,6 +27,10 @@
       url = "path:/home/rick/projects/noctalia-calendar";
       inputs.nixpkgs.follows = "nixpkgs";
     };
+    mddog = {
+      url = "github:qu8n/mddog";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
     # next-event = {
     #   url = "path:/home/rick/projects/qshell-next-event";
     #   inputs.nixpkgs.follows = "nixpkgs";
