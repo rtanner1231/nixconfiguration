@@ -127,6 +127,15 @@
       "paste-last"
     ];
 
+    # -- Meeting Notes --
+    "Mod+Shift+N" = {
+      repeat = false;
+      action.spawn = [
+        "meeting-note"
+        "toggle"
+      ];
+    };
+
     "Mod+Shift+P".action.power-off-monitors = [ ];
 
     # -- Column Width Presets --

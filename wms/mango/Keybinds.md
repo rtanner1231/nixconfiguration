@@ -26,6 +26,7 @@ Source of truth: [`home/settings/bindings.conf`](./home/settings/bindings.conf)
 | `SUPER + Print` | Region screenshot + annotate (`satty`) |
 | `SUPER + Space` | Toggle Hex voice dictation |
 | `CTRL + ALT + V` | Paste last Hex dictation |
+| `SUPER + SHIFT + N` | Toggle local AI meeting note recording |
 
 ## Named Scratchpads (Special Workspaces)
 

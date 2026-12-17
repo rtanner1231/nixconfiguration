@@ -191,6 +191,9 @@
       (bind "SUPER + SPACE" ''hl.dsp.global("anomaly.hex:dictation")'')
       (bind "CTRL + ALT + V" ''hl.dsp.global("anomaly.hex:paste-last")'')
 
+      # Meeting notes
+      (bind "SUPER + SHIFT + N" (exec "meeting-note toggle"))
+
       (bind "SUPER + W" ''hl.dsp.layout("colresize 1.0")'')
       (bind "SUPER + SHIFT + W" ''hl.dsp.layout("colresize 0.5")'')
 

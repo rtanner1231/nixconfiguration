@@ -22,6 +22,7 @@
     # ./vm.nix
     ./tailscale.nix
     ./printNode.nix
+    ./meeting-ai.nix
     # ./temp.nix
   ];
 
